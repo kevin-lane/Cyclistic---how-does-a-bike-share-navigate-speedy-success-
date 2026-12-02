@@ -1,0 +1,2 @@
+# Cyclistic---how-does-a-bike-share-navigate-speedy-success-
+Data analysis of the bike-sharing company Cyclistic's customers usage of the service. I was assigned to answer the question How do annual members and casual riders use Cyclistic bikes differently? This project is a part of the Google Data Analytics Professional Certificate program, which I participated in to learn more about data analysis.
